@@ -1,0 +1,30 @@
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+apps/web/.next/
+apps/web/out/
+
+# Data & ML Artifacts (big raw files dont store in git )
+*.csv
+*.parquet
+*.tif
+*.geojson
+ml/models/*.pkl
+ml/models/*.pt
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
